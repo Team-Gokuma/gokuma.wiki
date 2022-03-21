@@ -2,7 +2,7 @@
 ## 어쩔냉장고
 
 ### 프로젝트 기획서
-- [프로젝트 기획서](프로젝트 기획서)   
+- [프로젝트 기획서](프로젝트-기획서)   
 - [프로젝트 기획서 노션 ver](https://scented-saver-c2a.notion.site/3-3260f46256964867b8aa470e14884ce0)
 ### 와이어프레임
 - [와이어프레임](https://whimsical.com/gokuma-2bWmzF2MiVEBtbqBFh1YPb)
