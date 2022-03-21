@@ -18,10 +18,10 @@
 - [Swagger](https://app.swaggerhub.com/apis/Gokuma/gokuma_api_docs/1.0.0)
 
 ### README
-- [Team README](Team README)
-- [Front README](Front README)
-- [Back README](Back README)
-- [Data README](Data README)
+- [Team README](Team-README)
+- [Front README](Front-README)
+- [Back README](Back-README)
+- [Data README](Data-README)
 
 # 팀 소개
 ## [노션] 🐻고쿠마(6팀)
